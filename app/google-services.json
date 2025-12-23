@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676533181376",
+    "project_id": "fooddeliverydb-8c13c",
+    "storage_bucket": "fooddeliverydb-8c13c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676533181376:android:cc815d91a63384c3478625",
+        "android_client_info": {
+          "package_name": "com.daniel.fooddelivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxeEEtf8M_-RjhC3j-LCoE1Hv1RiGEBRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
