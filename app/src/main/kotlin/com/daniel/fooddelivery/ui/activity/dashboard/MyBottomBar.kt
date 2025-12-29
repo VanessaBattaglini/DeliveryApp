@@ -1,4 +1,4 @@
-package com.daniel.fooddelivery.Activity.Dashboard
+package com.daniel.fooddelivery.ui.activity.dashboard
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -60,7 +60,6 @@ fun MyBottomBar() {
 }
 
 data class BottomMenuList(
-
     val lable : String,
     val icon : Painter
 )

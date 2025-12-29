@@ -1,4 +1,4 @@
-package com.daniel.fooddelivery.Activity.Dashboard
+package com.daniel.fooddelivery.ui.activity.dashboard
 
 
 import androidx.compose.foundation.background
@@ -20,7 +20,7 @@ import androidx.compose.runtime.snapshots.SnapshotStateList
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.daniel.fooddelivery.Domain.BannerModel
+import com.daniel.fooddelivery.domain.model.BannerModel
 import com.google.accompanist.pager.ExperimentalPagerApi
 import com.google.accompanist.pager.HorizontalPager
 import com.google.accompanist.pager.rememberPagerState

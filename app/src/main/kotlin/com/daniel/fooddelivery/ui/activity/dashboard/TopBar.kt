@@ -1,7 +1,5 @@
-package com.daniel.fooddelivery.Activity.Dashboard
+package com.daniel.fooddelivery.ui.activity.dashboard
 
-import android.R.attr.fontWeight
-import android.R.attr.text
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
@@ -20,9 +18,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.constraintlayout.compose.ConstraintLayout
 import com.daniel.fooddelivery.R
-import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.sp
 
 

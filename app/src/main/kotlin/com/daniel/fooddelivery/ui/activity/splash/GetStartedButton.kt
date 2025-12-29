@@ -1,9 +1,5 @@
-package com.daniel.fooddelivery.Activity.Splash
+package com.daniel.fooddelivery.ui.activity.splash
 
-import android.R.attr.end
-import android.R.attr.shape
-import android.R.attr.text
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -47,7 +43,7 @@ fun GetStartedButton(onClick:() -> Unit = {}, modifier : Modifier = Modifier){
             Text(
                 text = "Inscribete",
                 fontSize = 16.sp,
-                color = Color.White
+                color = White
             )
         }
         Button(
@@ -63,7 +59,7 @@ fun GetStartedButton(onClick:() -> Unit = {}, modifier : Modifier = Modifier){
             Text(
                 text = "Empecemos",
                 fontSize = 16.sp,
-                color = Color.White
+                color = White
             )
         }
     }

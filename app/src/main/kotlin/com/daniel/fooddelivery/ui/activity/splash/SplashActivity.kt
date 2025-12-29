@@ -1,4 +1,4 @@
-package com.daniel.fooddelivery.Activity.Splash
+package com.daniel.fooddelivery.ui.activity.splash
 
 import android.content.Intent
 import android.os.Bundle
@@ -25,14 +25,13 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.constraintlayout.compose.ConstraintLayout
-import com.daniel.fooddelivery.Activity.BaseActivity
-import com.daniel.fooddelivery.Activity.Dashboard.MainActivity
+import com.daniel.fooddelivery.ui.activity.BaseActivity
+import com.daniel.fooddelivery.ui.activity.dashboard.MainActivity
 import com.daniel.fooddelivery.R
 
 class SplashActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         setContent{
             SplashScreen(onGetStartedClick =
                 {
